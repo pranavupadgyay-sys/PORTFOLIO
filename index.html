@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pranav Upadhyay – Python Developer &amp; Web Builder</title>
+  <meta name="description" content="Portfolio of Pranav Upadhyay, a Python developer and web builder studying at Goel Institute of Technology and Management, Lucknow.">
+  <meta property="og:title" content="Pranav Upadhyay – Python Developer &amp; Web Builder">
+  <meta property="og:description" content="Student at Goel Institute of Technology and Management, Lucknow. Turning ideas into clean, working software.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pranavupadgyay-sys.github.io/">
+  <meta name="theme-color" content="#0C0E14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <noscript>
+    <style>
+      #enter{display:none!important}
+      body.locked{overflow:auto}
+      .reveal,.hero-mask>span{opacity:1!important;transform:none!important}
+    </style>
+  </noscript>
+</head>
+<body class="locked awaiting-enter">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Custom cursor ring (desktop fine pointer only) -->
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Ambient fixed background layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Splash screen -->
+  <div id="enter" role="dialog" aria-modal="true" aria-label="Welcome">
+    <div class="splash-avatar-wrap">
+      <span class="splash-ring" aria-hidden="true"></span>
+      <span class="splash-ring splash-ring-2" aria-hidden="true"></span>
+      <img class="avatar" src="assets/pranav.jpg" alt="Pranav Upadhyay" width="108" height="108">
+    </div>
+    <small class="splash-kicker">Pranav Upadhyay &bull; Portfolio 2026</small>
+    <button id="enterBtn" type="button" class="magnetic" data-strength="14">
+      <span>Enter</span>
+    </button>
+    <p class="splash-note">Python developer and web builder. Starts with soft ambient music — mute anytime.</p>
+    <button id="enterSilentBtn" type="button" class="enter-silent">Enter silently</button>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="top" id="topHeader">
+    <div class="progress-bar" aria-hidden="true"><span id="progressFill"></span></div>
+    <div class="wrap head-inner">
+      <a class="brand" href="#home" aria-label="Pranav home">
+        <span class="brand-dot" aria-hidden="true"></span>PRANAV.
+      </a>
+
+      <nav id="mainNav" aria-label="Main">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="head-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme" title="Toggle light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <div class="wrap" id="home">
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-copy">
+          <p class="status hero-seq hero-seq-1">Available for opportunities</p>
+          <h1>
+            <span class="hero-mask"><span>Python</span></span>
+            <span class="hero-mask"><em>Developer</em></span>
+          </h1>
+          <div class="role-line hero-seq hero-seq-2" aria-live="polite">
+            <span class="role-prefix">Crafting</span>
+            <span class="typed-text" id="typedText">clean web apps</span>
+            <span class="caret" aria-hidden="true"></span>
+          </div>
+          <p class="sub hero-seq hero-seq-3">Student at Goel Institute of Technology and Management, Lucknow. I turn ideas into clean, working software.</p>
+          <div class="btns hero-seq hero-seq-4">
+            <a class="btn primary magnetic shimmer" href="#projects" data-strength="12">Selected work <span aria-hidden="true">&#8595;</span></a>
+            <a class="btn magnetic" href="#contact" data-strength="12">Contact me</a>
+          </div>
+
+          <div class="hero-stats hero-seq hero-seq-5">
+            <div class="stat-pill">
+              <strong data-count="4" data-suffix="+">0+</strong>
+              <span>Projects built</span>
+            </div>
+            <div class="stat-pill">
+              <strong data-count="6" data-suffix="+">0+</strong>
+              <span>Core skills</span>
+            </div>
+            <div class="stat-pill">
+              <strong data-count="1" data-suffix=" Live">0</strong>
+              <span>GitHub NLP app</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-seq hero-seq-2">
+          <div class="tilt-card" id="heroTilt">
+            <div class="photo-orbit" aria-hidden="true"></div>
+            <div class="photo">
+              <img src="assets/pranav.jpg" alt="Pranav Upadhyay" width="384" height="529" decoding="async">
+              <div class="photo-shine" aria-hidden="true"></div>
+            </div>
+            <div class="float-badge float-badge-top">
+              <span class="dot-live" aria-hidden="true"></span> Python &amp; Flask
+            </div>
+            <div class="float-badge float-badge-bot">
+              Lucknow, India
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Dual Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>C Programming</span><i class="sep"></i><span>Python</span><i class="sep"></i><span>Flask</span><i class="sep"></i><span>HTML5</span><i class="sep"></i><span>CSS3</span><i class="sep"></i><span>JavaScript</span><i class="sep"></i><span>NLP &amp; TF-IDF</span><i class="sep"></i><span>SQLite</span><i class="sep"></i><span>Git &amp; GitHub</span><i class="sep"></i>
+        <span>C Programming</span><i class="sep"></i><span>Python</span><i class="sep"></i><span>Flask</span><i class="sep"></i><span>HTML5</span><i class="sep"></i><span>CSS3</span><i class="sep"></i><span>JavaScript</span><i class="sep"></i><span>NLP &amp; TF-IDF</span><i class="sep"></i><span>SQLite</span><i class="sep"></i><span>Git &amp; GitHub</span><i class="sep"></i>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <!-- About -->
+      <section id="about" class="reveal">
+        <p class="label">01 &bull; About me</p>
+        <div class="about">
+          <div>
+            <h2>Building software that works &amp; feels great</h2>
+            <p class="lead">Hey, I&rsquo;m Pranav. I build modern web projects and Python applications, driven by a passion for solving real problems and crafting interfaces people enjoy using.</p>
+            <p>I started by mastering core programming concepts in C and Python, then moved into full-stack web apps with Flask, SQLite, and responsive frontends. Next, I&rsquo;m going deeper into NLP, automation tools, and shipping clean, open-source projects on GitHub.</p>
+            <div class="about-cta">
+              <a class="text-arrow" href="https://github.com/pranavupadgyay-sys" target="_blank" rel="noopener noreferrer">
+                Explore my GitHub profile <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </div>
+          <div>
+            <div class="photo-card spotlight-card">
+              <img class="about-photo" src="assets/pranav.jpg" alt="Pranav Upadhyay" width="384" height="529" loading="lazy">
+              <dl>
+                <dt>Education</dt>
+                <dd>Goel Institute of Technology and Management, Lucknow</dd>
+                <dt>Core Focus</dt>
+                <dd>Python backends, NLP chatbots, responsive web UIs</dd>
+                <dt>Based In</dt>
+                <dd>Lucknow, India</dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills with animated bars -->
+      <section id="skills" class="reveal">
+        <p class="label">02 &bull; Tech stack</p>
+        <h2>Skills &amp; toolkit</h2>
+        <div class="skills-grid">
+          <div class="skill-card spotlight-card reveal">
+            <div class="skill-head"><span>Python</span><b>90%</b></div>
+            <p>Scripting, OOP, Flask web apps, automation &amp; data tools</p>
+            <div class="bar"><span data-level="90"></span></div>
+          </div>
+          <div class="skill-card spotlight-card reveal">
+            <div class="skill-head"><span>HTML &amp; CSS</span><b>88%</b></div>
+            <p>Responsive layouts, Flexbox/Grid, keyframe animations &amp; UI polish</p>
+            <div class="bar"><span data-level="88"></span></div>
+          </div>
+          <div class="skill-card spotlight-card reveal">
+            <div class="skill-head"><span>C Programming</span><b>82%</b></div>
+            <p>Problem solving, logic building, core algorithms &amp; memory basics</p>
+            <div class="bar"><span data-level="82"></span></div>
+          </div>
+          <div class="skill-card spotlight-card reveal">
+            <div class="skill-head"><span>Flask &amp; SQLite</span><b>80%</b></div>
+            <p>REST APIs, blueprints, SQLAlchemy models, auth &amp; CRUD dashboards</p>
+            <div class="bar"><span data-level="80"></span></div>
+          </div>
+          <div class="skill-card spotlight-card reveal">
+            <div class="skill-head"><span>NLP &amp; scikit-learn</span><b>72%</b></div>
+            <p>Tokenization, lemmatization, TF-IDF vectors &amp; cosine similarity</p>
+            <div class="bar"><span data-level="72"></span></div>
+          </div>
+          <div class="skill-card spotlight-card reveal">
+            <div class="skill-head"><span>JavaScript &amp; Git</span><b>75%</b></div>
+            <p>Interactive DOM animations, fetch/AJAX, GitHub Pages &amp; version control</p>
+            <div class="bar"><span data-level="75"></span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="reveal">
+        <p class="label">03 &bull; Capabilities</p>
+        <h2>What I can do</h2>
+        <ol class="services">
+          <li class="reveal">
+            <span class="num">01</span>
+            <div class="svc-body">
+              <strong>C and Python programming</strong>
+              <small>Clean, modular logic and problem-solving programs built for clarity.</small>
+            </div>
+            <span class="svc-arrow" aria-hidden="true">&#8599;</span>
+          </li>
+          <li class="reveal">
+            <span class="num">02</span>
+            <div class="svc-body">
+              <strong>Website development</strong>
+              <small>Fast, responsive web apps with Flask backends and SQLite storage.</small>
+            </div>
+            <span class="svc-arrow" aria-hidden="true">&#8599;</span>
+          </li>
+          <li class="reveal">
+            <span class="num">03</span>
+            <div class="svc-body">
+              <strong>Frontend &amp; motion design</strong>
+              <small>Interactive UIs with smooth CSS/JS animations and dark/light themes.</small>
+            </div>
+            <span class="svc-arrow" aria-hidden="true">&#8599;</span>
+          </li>
+          <li class="reveal">
+            <span class="num">04</span>
+            <div class="svc-body">
+              <strong>Automation and scripts</strong>
+              <small>Practical Python utilities that save time on repetitive tasks.</small>
+            </div>
+            <span class="svc-arrow" aria-hidden="true">&#8599;</span>
+          </li>
+          <li class="reveal">
+            <span class="num">05</span>
+            <div class="svc-body">
+              <strong>Data handling and CSV</strong>
+              <small>Parsing, summarizing, and exporting structured TXT/CSV reports.</small>
+            </div>
+            <span class="svc-arrow" aria-hidden="true">&#8599;</span>
+          </li>
+          <li class="reveal">
+            <span class="num">06</span>
+            <div class="svc-body">
+              <strong>Tools and Git workflow</strong>
+              <small>Version control, GitHub Pages deployment, and clean project structure.</small>
+            </div>
+            <span class="svc-arrow" aria-hidden="true">&#8599;</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Projects with Filter & Interactive Modal -->
+      <section id="projects" class="reveal">
+        <div class="section-head-row">
+          <div>
+            <p class="label">04 &bull; Portfolio</p>
+            <h2>Selected work</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+            <span class="filter-pill" id="filterPill" aria-hidden="true"></span>
+            <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="python">Python &amp; AI</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="web">Web</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="data">Data</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card featured spotlight-card reveal" data-category="python web" data-project="ai-chatbot">
+            <div class="proj-top">
+              <p class="tag">Featured &bull; Python &amp; NLP</p>
+              <span class="proj-year">2026</span>
+            </div>
+            <h3>AI College Chatbot</h3>
+            <p>A full-stack college query assistant powered by TF-IDF vectorization and cosine similarity, complete with live notices and a CSRF-protected admin dashboard.</p>
+            <ul class="stack" aria-label="Tech stack">
+              <li>Flask</li>
+              <li>scikit-learn</li>
+              <li>NLTK</li>
+              <li>SQLite</li>
+            </ul>
+            <div class="proj-actions">
+              <a class="proj-link" href="https://github.com/pranavupadgyay-sys/AI-CHATBOT" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">&#8599;</span></a>
+              <button class="proj-details-btn" type="button" data-open-modal="ai-chatbot">Project details</button>
+            </div>
+          </article>
+
+          <article class="project-card spotlight-card reveal" data-category="web" data-project="greeting-site">
+            <div class="proj-top">
+              <p class="tag">Web &amp; Festive</p>
+              <span class="proj-year">2026</span>
+            </div>
+            <h3>Greeting Website</h3>
+            <p>A festive greeting experience featuring golden animations, smooth transitions, and personalized wishes crafted for mentors and family.</p>
+            <ul class="stack" aria-label="Tech stack">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Animations</li>
+            </ul>
+            <div class="proj-actions">
+              <button class="proj-details-btn" type="button" data-open-modal="greeting-site">Project details <span aria-hidden="true">&#8594;</span></button>
+            </div>
+          </article>
+
+          <article class="project-card spotlight-card reveal" data-category="python" data-project="rule-chatbot">
+            <div class="proj-top">
+              <p class="tag">Python Internship</p>
+              <span class="proj-year">2025</span>
+            </div>
+            <h3>Rule-Based Chatbot</h3>
+            <p>A conversational Python chatbot handling greetings, time queries, and jokes with clean intent rules and modular functions.</p>
+            <ul class="stack" aria-label="Tech stack">
+              <li>Python</li>
+              <li>Modular Design</li>
+            </ul>
+            <div class="proj-actions">
+              <button class="proj-details-btn" type="button" data-open-modal="rule-chatbot">Project details <span aria-hidden="true">&#8594;</span></button>
+            </div>
+          </article>
+
+          <article class="project-card spotlight-card reveal" data-category="python data" data-project="stock-tracker">
+            <div class="proj-top">
+              <p class="tag">Finance &amp; Data</p>
+              <span class="proj-year">2025</span>
+            </div>
+            <h3>Stock Portfolio Tracker</h3>
+            <p>A Python command-line tool that computes total portfolio value from stock holdings and exports clean summaries to TXT or CSV.</p>
+            <ul class="stack" aria-label="Tech stack">
+              <li>Python</li>
+              <li>CSV / TXT</li>
+            </ul>
+            <div class="proj-actions">
+              <button class="proj-details-btn" type="button" data-open-modal="stock-tracker">Project details <span aria-hidden="true">&#8594;</span></button>
+            </div>
+          </article>
+        </div>
+
+        <p class="more">More of my work is on <a href="https://github.com/pranavupadgyay-sys" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>.</p>
+      </section>
+
+      <!-- Journey with scroll-drawing timeline -->
+      <section id="journey" class="reveal">
+        <p class="label">05 &bull; Timeline</p>
+        <h2>Journey</h2>
+        <div class="timeline" id="timeline">
+          <div class="timeline-rail" aria-hidden="true"><span id="timelineFill"></span></div>
+
+          <div class="step reveal">
+            <span class="node" aria-hidden="true"></span>
+            <time datetime="2026">2026</time>
+            <div class="step-card spotlight-card">
+              <h3>Shipped AI College Chatbot on GitHub</h3>
+              <p>Built and deployed a full-stack Flask &amp; NLP chatbot featuring TF-IDF search, SQLite persistence, category quick-actions, and a secure admin panel.</p>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <span class="node" aria-hidden="true"></span>
+            <time datetime="2026">2026</time>
+            <div class="step-card spotlight-card">
+              <h3>Animated greeting sites &amp; portfolio</h3>
+              <p>Designed celebratory web experiences for mentors and family, then built this interactive dark-mode portfolio live on GitHub Pages with custom motion and ambient music.</p>
+            </div>
+          </div>
+
+          <div class="step reveal">
+            <span class="node" aria-hidden="true"></span>
+            <time datetime="2025">2025</time>
+            <div class="step-card spotlight-card">
+              <h3>Internship &amp; Python depth</h3>
+              <p>Strengthened problem solving, modular Python architecture, automation scripts, and CSV/TXT data-handling utilities.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="reveal">
+        <p class="label">06 &bull; Get in touch</p>
+        <h2 class="contact-title">Let&rsquo;s build something together</h2>
+        <div class="contact-me">
+          <img class="avatar" src="assets/pranav.jpg" alt="Pranav Upadhyay" width="84" height="84" loading="lazy">
+          <div>
+            <strong>Pranav Upadhyay</strong>
+            <span>Student &bull; Python Developer &bull; Lucknow, India</span>
+          </div>
+        </div>
+        <a class="mail" href="mailto:pranavupadgyay@gmail.com">pranavupadgyay@gmail.com</a>
+        <div class="links">
+          <button class="copy-btn magnetic" id="copyEmail" type="button" data-email="pranavupadgyay@gmail.com" data-strength="10">Copy email</button>
+          <a class="contact-link" href="https://github.com/pranavupadgyay-sys" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          <a class="contact-link" href="mailto:pranavupadgyay@gmail.com">Send email &#8599;</a>
+        </div>
+        <span class="sr-only" id="copyStatus" aria-live="polite"></span>
+      </section>
+
+      <footer>
+        <span>&copy; 2026 Pranav Upadhyay. Built with Python passion &amp; vanilla web tech.</span>
+        <a href="#home">Back to top &uarr;</a>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">&times;</button>
+      <p class="tag" id="modalTag"></p>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <h4>Key highlights</h4>
+      <ul class="modal-list" id="modalList"></ul>
+      <ul class="stack" id="modalStack"></ul>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true">Email copied!</div>
+
+  <!-- Floating Back-to-top with scroll ring -->
+  <button class="to-top" id="toTop" type="button" aria-label="Scroll back to top" hidden>
+    <svg viewBox="0 0 40 40" width="44" height="44" aria-hidden="true">
+      <circle class="ring-bg" cx="20" cy="20" r="17"></circle>
+      <circle class="ring-fg" id="topRingFg" cx="20" cy="20" r="17"></circle>
+    </svg>
+    <span aria-hidden="true">&uarr;</span>
+  </button>
+
+  <!-- Floating Sound Control with live equalizer -->
+  <button class="sound" id="sound" type="button" aria-pressed="true" hidden>
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="sound-label">Sound: on</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
